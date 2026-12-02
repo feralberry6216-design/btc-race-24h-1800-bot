@@ -1,8 +1,8 @@
 # Patient Trend Rider — 24h BTC Trading Bot
 
 [![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
-[![make.fun rank](https://make.fun/badge/btc-race-24h-20261201-1800/feralberry6216-design/btc-race-24h-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard)
-[![make.fun reward](https://make.fun/badge/btc-race-24h-20261201-1800/feralberry6216-design/btc-race-24h-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/feralberry6216-design/btc-race-24h-1800-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/feralberry6216-design/btc-race-24h-1800-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A long-only bot that trades Coinbase Wrapped BTC (cbBTC) against USDC, minute by minute,
 on the replayed on-chain prices of the `btc-race-24h-20261201-1800` competition. It starts
